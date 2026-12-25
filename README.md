@@ -1,4 +1,12 @@
-# MT6789 CONNSYS Out-of-Tree Kernel Modules (Wi-Fi & BlueZ Bluetooth)
+# MT6789 CONNSYS Out-of-Tree Kernel Modules (Archived / Superseded)
+
+> **ARCHIVED / SUPERSEDED**: These out-of-tree modules have been replaced by the clean in-tree Linux 7.4 driver stack in [`cpday11-dev/linux` (`cpday11-7.4`)](https://github.com/cpday11-dev/linux/tree/cpday11-7.4):
+> - `drivers/soc/mediatek/mtk_connsys/` (`mtk-connsys` core, BTIF, STP, WMT)
+> - `drivers/bluetooth/btmtk_stp.c` (`btmtk_stp` native BlueZ HCI transport)
+> - `drivers/net/wireless/mediatek/mtk_connsys_wifi/` (`mtk-connsys-wifi` mac80211 dual-band Wi-Fi)
+> - `Documentation/devicetree/bindings/soc/mediatek/mediatek,mt6789-connsys.yaml`
+>
+> This repository is kept archived for historical reference only.
 
 Out-of-tree MediaTek MT6789 (`SOC2_2` + `MT6631` A-die) connectivity kernel modules ported to **Mainline Linux 7.4** for **Coolpad CPDAY11**:
 
